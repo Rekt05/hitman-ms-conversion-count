@@ -83295,24 +83295,6 @@
     "MS": "Completed"
   },
   {
-    "weblink": "https://www.speedrun.com/hitman_woa/runs/zn59r13z",
-    "video": "https://www.youtube.com/watch?v=8zgEuISlHec",
-    "platform": "PC",
-    "submitted": "10/01/2026",
-    "time": "0:43:755",
-    "run_type": "IL",
-    "MS": "Completed"
-  },
-  {
-    "weblink": "https://www.speedrun.com/hitman_woa/runs/mepnx73y",
-    "video": "https://www.youtube.com/watch?v=8zgEuISlHec",
-    "platform": "PC",
-    "submitted": "10/01/2026",
-    "time": "0:43:755",
-    "run_type": "IL",
-    "MS": "Completed"
-  },
-  {
     "weblink": "https://www.speedrun.com/hitman_woa/runs/zx5jkg5m",
     "video": "https://youtu.be/kPLC6RZ8CTk",
     "platform": "PC",
@@ -89996,6 +89978,24 @@
     "platform": "PC",
     "submitted": "21/08/2026",
     "time": "0:42:727",
+    "run_type": "IL",
+    "MS": "Completed"
+  },
+  {
+    "weblink": "https://www.speedrun.com/hitman_woa/runs/yogpw00m",
+    "video": "https://www.youtube.com/watch?v=cjl8HIh2sSU",
+    "platform": "PC",
+    "submitted": "21/08/2026",
+    "time": "0:15:255",
+    "run_type": "IL",
+    "MS": "Completed"
+  },
+  {
+    "weblink": "https://www.speedrun.com/hitman_woa/runs/znlq2l8y",
+    "video": "https://youtu.be/bIh9Dku2EiY",
+    "platform": "PC",
+    "submitted": "25/08/2026",
+    "time": "0:11:452",
     "run_type": "IL",
     "MS": "Completed"
   }
