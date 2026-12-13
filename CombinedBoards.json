@@ -84960,15 +84960,6 @@
     "MS": "N/A"
   },
   {
-    "weblink": "https://www.speedrun.com/hitman_woa/runs/z5n5q55z",
-    "video": "https://youtu.be/07Pi8CbW5Ks?si=hEmA1DjCUCZ0U7bL",
-    "platform": "PS5",
-    "submitted": "21/02/2026",
-    "time": "0:45:495",
-    "run_type": "IL",
-    "MS": "Completed"
-  },
-  {
     "weblink": "https://www.speedrun.com/hitman_woa/runs/y8l37g1m",
     "video": "https://youtu.be/ZW1o-pS2xzM",
     "platform": "PC",
@@ -89996,6 +89987,15 @@
     "platform": "PC",
     "submitted": "25/08/2026",
     "time": "0:11:452",
+    "run_type": "IL",
+    "MS": "Completed"
+  },
+  {
+    "weblink": "https://www.speedrun.com/hitman_woa/runs/z14gn87z",
+    "video": "https://youtu.be/HQlkqsHc4Pw?is=MXbqglUWvYpE7I2A",
+    "platform": "Xbox Series X",
+    "submitted": "25/08/2026",
+    "time": "0:15:795",
     "run_type": "IL",
     "MS": "Completed"
   },
@@ -155727,6 +155727,15 @@
     "MS": "Completed"
   },
   {
+    "weblink": "https://www.speedrun.com/hitman_woa_extensions/runs/znnk458z",
+    "video": "https://youtu.be/wPeaBpUGLjM",
+    "platform": "PC",
+    "submitted": "08/12/2026",
+    "time": "0:46:282",
+    "run_type": "IL",
+    "MS": "Completed"
+  },
+  {
     "weblink": "https://www.speedrun.com/hitman_woa_ets/runs/zxg15qky",
     "video": "https://youtu.be/jrL0zRGsJw8",
     "platform": "PC",
@@ -174456,6 +174465,24 @@
     "MS": "Completed"
   },
   {
+    "weblink": "https://www.speedrun.com/hitman_woa_ets/runs/meqo4gqm",
+    "video": "https://youtu.be/dTosDkXfjVM",
+    "platform": "PC",
+    "submitted": "09/12/2026",
+    "time": "0:17:685",
+    "run_type": "IL",
+    "MS": "Completed"
+  },
+  {
+    "weblink": "https://www.speedrun.com/hitman_woa_ets/runs/zpjrpvnz",
+    "video": "https://www.youtube.com/watch?v=Lb3k8vCYqag",
+    "platform": "PC",
+    "submitted": "11/12/2026",
+    "time": "0:31:192",
+    "run_type": "IL",
+    "MS": "Completed"
+  },
+  {
     "weblink": "https://www.speedrun.com/hitman_woa_escalations/runs/zgrjdjnm",
     "video": "https://youtu.be/aI8swKhU01A",
     "platform": "PC",
@@ -181553,6 +181580,15 @@
     "platform": "PC",
     "submitted": "06/12/2026",
     "time": "1:28",
+    "run_type": "FG",
+    "MS": "N/A"
+  },
+  {
+    "weblink": "https://www.speedrun.com/hitman_woa_freelancer/runs/yd75nvxy",
+    "video": "https://youtu.be/TnWc2TxcdiM",
+    "platform": "PC",
+    "submitted": "11/12/2026",
+    "time": "2:49",
     "run_type": "FG",
     "MS": "N/A"
   }

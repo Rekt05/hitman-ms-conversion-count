@@ -84960,15 +84960,6 @@
     "MS": "N/A"
   },
   {
-    "weblink": "https://www.speedrun.com/hitman_woa/runs/z5n5q55z",
-    "video": "https://youtu.be/07Pi8CbW5Ks?si=hEmA1DjCUCZ0U7bL",
-    "platform": "PS5",
-    "submitted": "21/02/2026",
-    "time": "0:45:495",
-    "run_type": "IL",
-    "MS": "Completed"
-  },
-  {
     "weblink": "https://www.speedrun.com/hitman_woa/runs/y8l37g1m",
     "video": "https://youtu.be/ZW1o-pS2xzM",
     "platform": "PC",
@@ -89996,6 +89987,15 @@
     "platform": "PC",
     "submitted": "25/08/2026",
     "time": "0:11:452",
+    "run_type": "IL",
+    "MS": "Completed"
+  },
+  {
+    "weblink": "https://www.speedrun.com/hitman_woa/runs/z14gn87z",
+    "video": "https://youtu.be/HQlkqsHc4Pw?is=MXbqglUWvYpE7I2A",
+    "platform": "Xbox Series X",
+    "submitted": "25/08/2026",
+    "time": "0:15:795",
     "run_type": "IL",
     "MS": "Completed"
   }
